@@ -60,8 +60,8 @@ REPOS = [
         "repo": "holtdroid",
         "title": "Holtdroid",
         "accent": "#3ddc84",
-        "lines": ["A cozy holt for your test Androids.", "Device screen, WebView DevTools, clipboard", "and VPN for any APK, in one browser tab."],
-        "chips": ["Go", "React", "Kubernetes", "Apache-2.0"],
+        "lines": ["Self-hosted Android in a browser tab:", "WebView DevTools, HTTPS MITM, Frida,", "Appium and MCP for any APK."],
+        "chips": ["Docker", "Kubernetes", "MCP", "Apache-2.0"],
     },
     {
         "repo": "holtdroid-webview",
@@ -82,7 +82,7 @@ REPOS = [
         "title": "Redroid images",
         "accent": "#e5533d",
         "lines": ["Android in a container, one image", "per version, with ARM64 translation", "for Holtdroid sessions."],
-        "chips": ["Android 11–15", "redroid", "x86_64"],
+        "chips": ["Android 11–16", "redroid", "x86_64", "arm64"],
     },
     {
         "repo": "holtdroid-sync",
